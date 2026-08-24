@@ -18,6 +18,7 @@ related: ["glossary", "ADR/001_language", "ADR/002_llm_agent_development"]
 supersedes: []
 
 ---
+# Начало проекта
 
 # Краткое описание
 
