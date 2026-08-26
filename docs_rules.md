@@ -269,3 +269,5 @@ GitHub, GitLab, VS Code preview и большинство современных
 |---|---|---|
 | 001 | 01_main | Главный файл в проекте о целях и задачах проекта |
 | 002 | glossary | Список используемых терминов в проекте |
+
+[Правила оформления от GitHub](https://docs.github.com/ru/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
